@@ -1,0 +1,23 @@
+<mat-card class="p-1 m-1">
+  <mat-card-header>
+    <mat-card-title>Task List</mat-card-title>
+  </mat-card-header>
+
+  <mat-card-content>
+    @if (loading()) { Loading... } @else { @for (task of tasks(); track task.id)
+    {
+    <app-task-card
+      class="p-3 m-3"
+      [task]="task"
+      (toggleCompleted)="store.toggleCompleted($event)"
+    />
+    } }
+  </mat-card-content>
+
+  <mat-card-footer>
+    <button mat-flat-button routerLink="">
+      <mat-icon fontIcon="arrow_back"></mat-icon>
+      Dashboard
+    </button>
+  </mat-card-footer>
+</mat-card>

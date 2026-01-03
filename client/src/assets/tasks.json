@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "title": "Design Angular demo app",
+    "description": "Create a modern Angular demo showcasing signals and standalone components",
+    "completed": false,
+    "status": "open"
+  },
+  {
+    "id": "2",
+    "title": "Implement TaskStore",
+    "description": "Use signals, computed values, and effects",
+    "completed": true,
+    "status": "done"
+  },
+  {
+    "id": "3",
+    "title": "Add SSR support",
+    "description": "Enable Angular SSR and hydration",
+    "completed": false,
+    "status": "in-progress"
+  }
+]

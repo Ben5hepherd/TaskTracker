@@ -1,0 +1,27 @@
+<mat-card class="p-2 m-2">
+  <mat-card-header>
+    <mat-card-title>Dashboard</mat-card-title>
+  </mat-card-header>
+
+  <mat-card-content>
+    @if(loading()) { Loading... }@else{
+    <mat-card class="m-2 p-2">
+      <mat-card-subtitle>Total Tasks</mat-card-subtitle>
+      <p>{{ totalTasks() }}</p>
+
+      <mat-card-subtitle>Completed</mat-card-subtitle>
+      <p>{{ completedTasks() }}</p>
+
+      <mat-card-subtitle>Open</mat-card-subtitle>
+      <p>{{ openTasks() }}</p>
+    </mat-card>
+    }
+  </mat-card-content>
+
+  <mat-card-footer>
+    <button mat-flat-button routerLink="/tasks">
+      View all tasks
+      <mat-icon fontIcon="arrow_forward"></mat-icon>
+    </button>
+  </mat-card-footer>
+</mat-card>
